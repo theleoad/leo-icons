@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // Pao de queijo: three warm cheese breads on a plate, one of them torn open
 export function draw(o) {
   const ball = (cx, cy, rx, ry, spots) => {
