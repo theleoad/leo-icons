@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A stopwatch
 export function draw(o) {
   o.r(9, 1, 6, 2, C.Gm); o.r(9, 1, 3, 1, C.G); o.r(11, 3, 2, 2, C.Gd); o.l(18, 5, 20, 7, C.Gm); o.l(19, 5, 20, 6, C.Gm);
