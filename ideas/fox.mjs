@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // The fox of the woodland
 export function draw(o) {
   o.poly([[2, 1], [9, 7], [15, 7], [22, 1], [22, 12], [12, 23], [2, 12]], C.Ad); o.poly([[2, 1], [8, 6], [5, 9], [2, 9]], C.Ad);

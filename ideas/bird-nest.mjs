@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A small bird watching over its eggs
 export function draw(o) {
   o.poly([[14, 7], [21, 2], [23, 5], [16, 11]], C.Td); o.d(11, 9.5, 6.2, C.T, 5.8); o.d(7.5, 6.5, 4.4, C.T); // tail, body, head

@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A steam locomotive
 export function draw(o) {
   o.r(4, 4, 4, 2, C.Il); o.r(5, 6, 2, 3, C.I); o.r(4, 4, 2, 1, C.Gd);

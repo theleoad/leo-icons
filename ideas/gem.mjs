@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A cut gem
 export function draw(o) {
   o.poly([[6, 3], [18, 3], [23, 9], [12, 22.5], [1, 9]], C.T);

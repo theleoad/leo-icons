@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A red planet turning green: ice on top, the first forests, a lake and the lights of a few towns
 export function draw(o) {
   o.d(12, 12, 10.9, C.Rd); o.d(11.2, 11.2, 9.9, C.R); o.d(9.6, 9.6, 7.6, C.Rl); o.d(10.6, 10.6, 8, C.R);
