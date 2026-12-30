@@ -7,7 +7,7 @@ const plain = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 let pt = false, pack = '', now = null;
 
-items.forEach((li) => { li.key = plain(li.dataset.k); li.id = ''; li.path = $('a', li).getAttribute('href').slice(1); });
+items.forEach((li) => { li.key = plain(li.dataset.k); li.key = ` ${li.key} ${li.key.replace(/[-/]/g, ' ')}`; li.path = $('a', li).getAttribute('href').slice(1); });
 const say = (en, br) => (pt ? br : en);
 const nameOf = (li) => $('span', li).textContent;
 
@@ -53,7 +53,7 @@ addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(() =>
 function filter() {
   const words = plain(q.value).split(/\s+/).filter(Boolean);
   let n = 0, above = null;
-  for (const li of items) { const ok = words.every((w) => li.key.includes(w)); li.hidden = !ok; }
+  for (const li of items) { const ok = words.every((w) => li.key.includes(` ${w}`)); li.hidden = !ok; }
   for (const p of packs) { const k = $$('li:not([hidden])', p).length, ok = k > 0 && (!pack || p.dataset.pack === pack); p.hidden = !ok; if (!ok) continue; n += k; p.classList.toggle('first', !above); if (above) p.style.setProperty('--prev', getComputedStyle(above).getPropertyValue('--c')); above = p; }
   $('#none').hidden = n > 0;
   $$('.chips button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.go === pack));
@@ -80,11 +80,15 @@ function fill(li) {
 }
 function route() {
   const li = items.find((i) => i.path === decodeURIComponent(location.hash.slice(1)));
-  if (li) { fill(li); if (!card.open) card.showModal(); } else if (card.open) card.close();
+  if (li) { fill(li); if (!card.open) card.showModal(); } else if (card.open) shut();
 }
-card.addEventListener('close', () => { now = null; if (location.hash) history.replaceState(null, '', location.pathname + location.search); });
-card.addEventListener('click', (e) => { if (e.target === card) card.close(); });
-$('.close').onclick = () => card.close();
+function shut() {
+  if (card.open) card.close();
+  now = null; if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+}
+card.addEventListener('close', () => { if (now) shut(); }); // the Esc key
+card.addEventListener('click', (e) => { if (e.target === card) shut(); });
+$('.close').onclick = shut;
 function turn(d) {
   const list = items.filter((li) => !li.hidden && !li.closest('.pack').hidden), pool = list.includes(now) ? list : items;
   const next = pool[(pool.indexOf(now) + d + pool.length) % pool.length];
