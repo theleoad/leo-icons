@@ -86,7 +86,7 @@ dialog::backdrop{background:#0E0814B3}
 @media (max-width:1240px){.tools .wide{flex-wrap:wrap}.chips{flex:1 1 100%;overflow-x:auto;scrollbar-width:none;margin-inline:-24px;padding-inline:24px}.chips::-webkit-scrollbar{display:none}html{scroll-padding-top:150px}}
 @media (max-width:820px){.hero{grid-template-columns:1fr;padding:20px 0 48px}.stage{width:192px;margin-top:4px}.stage canvas{width:192px;height:192px}}
 @media (max-width:640px){
-  .wide{width:calc(100% - 40px)}.big{--t:min(17vw,84px)}.mini{--t:17px}.stuck .home{width:146px}.home{margin-right:-12px}
+  .wide{width:calc(100% - 40px)}.big{--t:min(17vw,84px)}.mini{--t:17px}.stuck .home{width:146px}
   .chips{margin-inline:-20px;padding-inline:20px}.search{flex-basis:150px;gap:8px;padding:0 10px}
   .pack{padding:40px 0 56px}.pack ul{grid-template-columns:repeat(3,1fr);gap:4px}.pack li a{font-size:14px;padding:16px 4px 12px}
   .street{justify-content:flex-start}
