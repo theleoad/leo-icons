@@ -1,7 +1,8 @@
-// Writes every pack: SVG, PNG and a cover. Run: node build.mjs [pack]
+// Writes every pack (SVG, PNG and a cover) and the showcase. Run: node build.mjs [pack]
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { deflateSync, crc32 } from 'node:zlib';
 import { SIZE, render } from './src/kit.mjs';
+import { writePage } from './site/page.mjs';
 
 const PNG_SCALE = 8, COVER_SCALE = 5, COLUMNS = 6, PAPER = '#F2F2EE';
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -40,3 +41,4 @@ for (const pack of packs.filter((p) => !process.argv[2] || p === process.argv[2]
   }));
   console.log(`${pack}: ${icons.length}`);
 }
+writePage();
