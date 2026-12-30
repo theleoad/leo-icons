@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A square of land: a walled town, a road and fields
 export function draw(o) {
   o.r(1, 1, 22, 21, C.Gr); o.r(1, 22, 22, 1, C.Grd); o.r(1, 1, 1, 21, C.Grl);
