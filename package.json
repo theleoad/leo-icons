@@ -1,0 +1,50 @@
+{
+  "name": "@theleoad/icons",
+  "version": "1.0.0",
+  "description": "Free 8-bit icons about coffee, music, board games, teaching, code and Goiás. SVG and PNG.",
+  "keywords": [
+    "icons",
+    "pixel-art",
+    "8-bit",
+    "svg",
+    "pixel",
+    "retro",
+    "coffee",
+    "boardgame"
+  ],
+  "homepage": "https://theleoad.github.io/leo-icons/",
+  "bugs": "https://github.com/theleoad/leo-icons/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theleoad/leo-icons.git"
+  },
+  "license": "MIT",
+  "author": "Leo AD (https://theleoad.com)",
+  "type": "module",
+  "exports": {
+    "./coffee/*.svg": "./packs/coffee/svg/*.svg",
+    "./coffee/*.png": "./packs/coffee/png/*.png",
+    "./music/*.svg": "./packs/music/svg/*.svg",
+    "./music/*.png": "./packs/music/png/*.png",
+    "./boardgame/*.svg": "./packs/boardgame/svg/*.svg",
+    "./boardgame/*.png": "./packs/boardgame/png/*.png",
+    "./classroom/*.svg": "./packs/classroom/svg/*.svg",
+    "./classroom/*.png": "./packs/classroom/png/*.png",
+    "./dev/*.svg": "./packs/dev/svg/*.svg",
+    "./dev/*.png": "./packs/dev/png/*.png",
+    "./goias/*.svg": "./packs/goias/svg/*.svg",
+    "./goias/*.png": "./packs/goias/png/*.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "packs/*/svg/*.svg",
+    "packs/*/png/*.png"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
