@@ -36,13 +36,15 @@ Pequi, pamonha, the maned wolf, the masked riders of the Cavalhadas: the food, t
 
 ## Use
 
-Download the repository, or just the files you need, from `packs/<pack>/`:
+Download a pack, or all of them, from the [latest release](https://github.com/theleoad/leo-icons/releases/latest). Each one has:
 
 - `svg/`: 24 x 24, sharp at any size
 - `png/`: 192 x 192, transparent background
 
+Or link straight to an icon, with nothing to install:
+
 ```html
-<img src="packs/coffee/svg/mug.svg" width="48" height="48" alt="">
+<img src="https://cdn.jsdelivr.net/gh/theleoad/leo-icons@1.0.0/packs/coffee/svg/mug.svg" width="48" height="48" alt="">
 ```
 
 Pixels look best at multiples of 24: 24, 48, 72, 96. When you scale a PNG in the browser, add `image-rendering: pixelated`.
