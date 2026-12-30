@@ -117,7 +117,7 @@ $$('[data-copy]').forEach((b) => {
 });
 
 /* ---------- The stage: one icon dissolves into the next, pixel by pixel ---------- */
-const CAST = ['goias/pequi', 'coffee/dripper', 'goias/toucan', 'boardgame/d20', 'dev/rubber-duck', 'music/turntable', 'classroom/globe', 'dev/robot', 'music/accordion', 'goias/maned-wolf'];
+const CAST = ['pequi', 'corn', 'flag', 'church', 'ipe', 'straw-hat'].map((n) => `goias/${n}`);
 const ctx = $('#stage canvas').getContext('2d', { willReadFrequently: true });
 let shown = null, seen = true;
 async function pixels(path) {
@@ -126,7 +126,7 @@ async function pixels(path) {
 }
 async function play() {
   const order = Array.from({ length: 576 }, (_, i) => i);
-  for (let k = 0; ; k = (k + 1) % CAST.length) {
+  for (let k = Math.floor(Math.random() * CAST.length); ; k = (k + 1) % CAST.length) { // each visit opens with a different one
     const next = await pixels(CAST[k]), li = items.find((i) => i.path === CAST[k]);
     if (!shown || calm.matches) ctx.putImageData(next, 0, 0);
     else {
