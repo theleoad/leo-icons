@@ -6,6 +6,8 @@ Free 8-bit icons about the things I like: coffee, music, board games, teaching, 
 
 Every icon sits on the same 24 x 24 grid, with one palette, one dark outline and light coming from the top left, so you can mix the packs.
 
+**[See, search and copy them all](https://theleoad.github.io/leo-icons/)**
+
 ## Packs
 
 ### Coffee
@@ -46,6 +48,18 @@ Or link straight to an icon, with nothing to install:
 ```html
 <img src="https://cdn.jsdelivr.net/gh/theleoad/leo-icons@1.0.0/packs/coffee/svg/mug.svg" width="48" height="48" alt="">
 ```
+
+Or install the package:
+
+```sh
+npm install @theleoad/icons
+```
+
+```js
+import pequi from '@theleoad/icons/goias/pequi.svg';
+```
+
+The path is always `pack/icon.svg` or `pack/icon.png`. What you get from the import depends on your bundler: in Vite it is the address of the image.
 
 Pixels look best at multiples of 24: 24, 48, 72, 96. When you scale a PNG in the browser, add `image-rendering: pixelated`.
 
