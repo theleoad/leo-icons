@@ -66,7 +66,7 @@ export function writePage() {
         ${t('SVG and PNG, free for any use', 'SVG e PNG, livre para qualquer uso', 'span', 'class="note"')}
       </div>
     </div>
-    <a class="stage" id="stage" href="#coffee/dripper"><canvas width="24" height="24" aria-hidden="true"></canvas><span id="stage-name">Dripper</span></a>
+    <a class="stage" id="stage" href="#goias/pequi"><canvas width="24" height="24" aria-hidden="true"></canvas><span id="stage-name">Pequi</span></a>
   </div>
 </header>
 

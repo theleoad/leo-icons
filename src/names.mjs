@@ -1,11 +1,11 @@
 // What each pack and icon is called: English, Portuguese, extra words for the search
 export const PACKS = {
+  goias: ['Goiás', 'Goiás', 'goiás', 'goiás'],
   coffee: ['Coffee', 'Café', 'coffee', 'café'],
   music: ['Music', 'Música', 'music', 'música'],
   boardgame: ['Board games', 'Boardgame', 'boardgame', 'boardgame'],
   classroom: ['Classroom', 'Sala de aula', 'classroom', 'aula'],
   dev: ['Dev', 'Dev', 'dev', 'dev'],
-  goias: ['Goiás', 'Goiás', 'goiás', 'goiás'],
 };
 
 export const NAMES = {

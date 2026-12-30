@@ -117,7 +117,7 @@ $$('[data-copy]').forEach((b) => {
 });
 
 /* ---------- The stage: one icon dissolves into the next, pixel by pixel ---------- */
-const CAST = ['coffee/dripper', 'goias/toucan', 'boardgame/d20', 'dev/rubber-duck', 'music/turntable', 'goias/pequi', 'classroom/globe', 'dev/robot', 'music/accordion', 'goias/maned-wolf'];
+const CAST = ['goias/pequi', 'coffee/dripper', 'goias/toucan', 'boardgame/d20', 'dev/rubber-duck', 'music/turntable', 'classroom/globe', 'dev/robot', 'music/accordion', 'goias/maned-wolf'];
 const ctx = $('#stage canvas').getContext('2d', { willReadFrequently: true });
 let shown = null, seen = true;
 async function pixels(path) {
