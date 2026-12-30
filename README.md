@@ -2,7 +2,7 @@
 
 # leo/icons
 
-Free 8-bit icons about the things I like: coffee, music, board games, teaching and code.
+Free 8-bit icons about the things I like: coffee, music, board games, teaching, code and Goiás, the state in the middle of Brazil where I live.
 
 Every icon sits on the same 24 x 24 grid, with one palette, one dark outline and light coming from the top left, so you can mix the packs.
 
@@ -27,6 +27,12 @@ Every icon sits on the same 24 x 24 grid, with one palette, one dark outline and
 ### Dev
 
 ![Dev pack](packs/dev/cover.png)
+
+### Goiás
+
+Pequi, pamonha, the maned wolf, the masked riders of the Cavalhadas: the food, the savanna and the traditions of my state.
+
+![Goiás pack](packs/goias/cover.png)
 
 ## Use
 
