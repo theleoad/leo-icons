@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // Rice with pequi, straight from the iron pot
 export function draw(o) {
   o.d(12, 9, 9, '#FFF0C4', 5.5); o.d(11, 8, 7.5, C.W, 4.2);

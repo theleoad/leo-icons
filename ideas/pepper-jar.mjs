@@ -1,4 +1,4 @@
-import { C } from '../kit.mjs';
+import { C } from '../src/kit.mjs';
 // A jar of pickled bode peppers
 export function draw(o) {
   o.r(7, 1, 10, 4, C.Brl); o.r(7, 1, 10, 1, C.Crd); o.r(15, 2, 2, 3, C.Br); o.r(6, 5, 12, 1, C.W); o.r(6, 6, 12, 1, C.Glass);
